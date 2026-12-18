@@ -35,10 +35,10 @@ W = ([[1,0],[0,0],[0,0]])
 
 # Recurrent connections: each neuron excites its next neighbor
 # Rows represent receiving (postsynaptic) neurons and columns represent sending (presynaptic) neurons
-M = ([[0,-1,0],[1,0,-1],[0,1,0]])
+M = ([[0,0,0],[1,0,0],[0,1,0]])
 
 # Time loop: forward Euler method
-## tau_r * dv/dt = -1 * v + F(I_s), where F = [I_s-gamma]+ and I_s = W * u
+## tau_r * dv/dt = -1 * v + F(I_s), where F = [I_s-gamma]+ and I_s = W * u + M * v
 ## dv/dt = (-1 * v + max(0, (W*u-gamma)))/tau_r
 for k in tqdm(range(len(t) - 1)):
     # Unless we turn off the input, it will keep supplying
