@@ -88,5 +88,6 @@ axes[0].legend(loc="upper right")
 axes[0].set_title("FHN network: membrane potentials")
 axes[-1].set_xlabel("Time (ms)")
 plt.tight_layout()
+plt.savefig('../../results/FHNsimulation.png', format='png')
 plt.show()
 
