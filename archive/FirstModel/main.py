@@ -1,5 +1,5 @@
-import archive.skinsimulator as skinsimulator
-import archive.networksimulator as networksimulator
+import archive.FirstModel.skinsimulator as skinsimulator
+import archive.FirstModel.networksimulator as networksimulator
 
 
 # Global values: simulation parameters can be changed here

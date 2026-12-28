@@ -1,4 +1,4 @@
-from archive.MotorUnit import MotorUnit
+from archive.FirstModel.MotorUnit import MotorUnit
 
 """
 Instantiate motor units and connect them
