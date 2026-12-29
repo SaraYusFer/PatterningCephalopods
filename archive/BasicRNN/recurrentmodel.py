@@ -30,8 +30,8 @@ s[0] = v
 u[0] = 20 # Hz
 
 # Modify weights to have recurrent connections and inhibitory neurons
-# First Input neuron excites neuron 0, second input neuron excites neuron 1
-W = ([[1,0],[0,0],[0,0]])
+# First Input neuron excites neuron 0, second input neuron excites neuron 1 
+W = ([[1,0],[0,1],[0,0]])
 
 # Recurrent connections: each neuron excites its next neighbor
 # Rows represent receiving (postsynaptic) neurons and columns represent sending (presynaptic) neurons

@@ -27,7 +27,7 @@ N = input_size + output_size # all neurons are now FHN units: indices 0-1 input,
 # Weights, as in recurrentmodel.py
 # Rows represent receiving (postsynaptic) neurons and columns represent sending (presynaptic) neurons
 # W_ij > 0 means excitatory and W_ij < 0 inhibitory
-W_in = np.array([[1,0],[0,0],[0,0]])      # input -> output (W in recurrentmodel.py)
+W_in = np.array([[1,0],[0,1],[0,0]])      # input -> output (W in recurrentmodel.py)
 M = np.array([[0,0,0],[1,0,0],[0,1,0]])   # output -> output: each neuron excites its next neighbor
 
 # Combine both into one N x N weight matrix (the matrix we will learn later)
@@ -88,6 +88,6 @@ axes[0].legend(loc="upper right")
 axes[0].set_title("FHN network: membrane potentials")
 axes[-1].set_xlabel("Time (ms)")
 plt.tight_layout()
-plt.savefig('../../results/FHNsimulation.png', format='png')
+plt.savefig('../../results/FHNsimulation2.png', format='png')
 plt.show()
 
